@@ -1,0 +1,4 @@
+*.csv filter=lfs diff=lfs merge=lfs -text
+models/linear_regression.joblib filter=lfs diff=lfs merge=lfs -text
+models/scaler.joblib filter=lfs diff=lfs merge=lfs -text
+models/feature_names.joblib filter=lfs diff=lfs merge=lfs -text

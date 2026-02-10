@@ -1,14 +1,16 @@
 __pycache__/
 .ipynb_checkpoints/
-*.csv
 *.h5
 *.pkl
 .env
 venv/
 
-# Ignore macOS and large local data
+# Ignore macOS
 .DS_Store
+
+# Ignore only the large raw data file and zip
 data/household_power_consumption.txt
 *.zip
-*.joblib
-models/*.joblib
+
+# Ignore large random forest model (too big for GitHub)
+models/random_forest.joblib
